@@ -410,7 +410,8 @@ const studioHtml = `<!DOCTYPE html>
 <meta name="color-scheme" content="light dark">
 <script>
 try {
-  const saved = localStorage.getItem("readme-studio-scheme");
+  const qp = new URLSearchParams(location.search).get("theme");
+  const saved = (qp === "dark" || qp === "light") ? qp : localStorage.getItem("readme-studio-scheme");
   document.querySelector('meta[name="color-scheme"]').content = saved || "light dark";
 } catch {}
 </script>

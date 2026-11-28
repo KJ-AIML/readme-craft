@@ -2,7 +2,7 @@
   <img src="assets/icon.svg" alt="readme-craft emblem" width="84" height="84">
   <h1>readme-craft</h1>
   <p><strong>Stop shipping generic AI walls of text as your GitHub README.</strong></p>
-  <p>An agent skill for writing high-conversion, codebase-accurate GitHub READMEs — built from auditing 34 top-starred repositories into 10 wireframe archetypes.</p>
+  <p>An agent skill for writing and auditing high-conversion, codebase-accurate GitHub READMEs — built from 34 top-starred repositories into 10 wireframe archetypes.</p>
   <p>
     <img src="https://img.shields.io/badge/Archetypes-10_Styles-10B981?style=flat-square" alt="10 Styles">
     <img src="https://img.shields.io/badge/Audited_Repos-34-1F6FEB?style=flat-square" alt="34 Audited Repos">
@@ -10,10 +10,10 @@
     <img src="https://img.shields.io/badge/License-MIT-0D9488?style=flat-square" alt="License: MIT">
   </p>
   <p>
-    <a href="#install"><strong>Install</strong></a> ·
+    <a href="https://kj-aiml.github.io/readme-craft/"><strong>Live Wireframe Studio ↗</strong></a> ·
+    <a href="#install">Install</a> ·
     <a href="#the-10-archetypes">10 Archetypes</a> ·
-    <a href="#interactive-wireframe-studio">Wireframe Studio</a> ·
-    <a href="#hybrid-blends">Hybrid Blends</a> ·
+    <a href="#pre-ship-auditor">Auditor CLI</a> ·
     <a href="./SKILL.md">SKILL.md</a>
   </p>
 </div>
@@ -34,7 +34,7 @@
 
 | 1 · Audit Repo | 2 · Pick Archetype | 3 · Compose Blocks | 4 · Anti-Slop Gate |
 | :--- | :--- | :--- | :--- |
-| Reads real manifests, CLI flags, license, and assets — zero invented claims. | Routes automatically to 1 of 10 star-proven styles (or blends two cleanly). | Applies `<picture>` dark/light media, grids, Mermaid, GFM alerts, and `<details>`. | Enforces the 5-second fold test, link integrity, and zero AI buzzwords. |
+| Reads real manifests, CLI flags, license, and assets — zero invented claims. | Routes automatically to 1 of 10 star-proven styles (or blends two cleanly). | Applies `<picture>` dark/light media, grids, Mermaid, GFM alerts, and `<details>`. | Runs `scripts/audit-readme.mjs` to catch dead links, badge bloat, and AI hype. |
 
 ---
 
@@ -55,9 +55,33 @@ git clone https://github.com/KJ-AIML/readme-craft.git ~/.agents/skills/readme-cr
 ### What You Can Ask
 
 - *"Write a GitHub README for this repo using `readme-craft`."*
-- *"Audit our current README against the 5-second test and rewrite it in Style 01 (Hardware Instrument)."*
+- *"Audit our current README and do a Surgical Upgrade without removing sponsors or Star History."*
 - *"Blend Style 01 + Style 07 with dark/light `<picture>` SVG diagrams for this Rust desktop app."*
-- *"Trim this monorepo README down to Style 09 (under 55 lines)."*
+- *"Write an internal team README (Style 07 + 10, zero badges) focused on 5-minute onboarding."*
+
+---
+
+## Interactive Wireframe Studio
+
+Browse all 10 archetypes live in GitHub Light & Dark mode with toggleable wireframe redlines and 1-click Markdown copy: **[kj-aiml.github.io/readme-craft ↗](https://kj-aiml.github.io/readme-craft/)**
+
+<div align="center">
+  <a href="https://kj-aiml.github.io/readme-craft/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/studio-light.png">
+      <img alt="Interactive 10-Style GitHub README Wireframe Studio preview" src="assets/studio-light.png" width="840">
+    </picture>
+  </a>
+</div>
+
+<br>
+
+Or open [`examples/studio.html`](./examples/studio.html) offline and rebuild after editing any demo:
+
+```bash
+node examples/build-studio.mjs
+```
 
 ---
 
@@ -80,32 +104,28 @@ Every style is demonstrated side-by-side on the same reference product (`Kestrel
 
 ---
 
-## Interactive Wireframe Studio
+## Pre-Ship Auditor
 
-Open [`examples/studio.html`](./examples/studio.html) locally in any browser (zero external dependencies) to preview all 10 archetypes interactively with:
-
-- **Wireframe Redlines** toggle (`BLOCK 1`, `BLOCK 2`, ... structure callouts)
-- **Preview / Raw `.md`** switch + 1-click **Copy Markdown**
-- **System / Light / Dark** GitHub Primer theme switching
-
-Rebuild after editing any demo in `examples/demos/`:
+Run the zero-dependency validator against any `README.md` before pushing:
 
 ```bash
-node examples/build-studio.mjs
+node scripts/audit-readme.mjs README.md --style 02 --strict
 ```
+
+Checks broken local file paths, broken `#anchor` links, missing blank lines after `</summary>`, unpaired dark/light `<picture>` blocks, badge bloat/style mismatch, AI-hype clichés, and Style `09` line caps.
 
 ---
 
-## Hybrid Blends
+## Hybrid Blends & Modes
 
-When one pure archetype isn't enough, pair **one primary spine** with **one signature block**:
+Pair **one primary spine** with **one signature block**, or choose **Surgical Upgrade Mode** (preserves existing sponsors/Star History) or **Internal Team Mode** (`07 + 10`, zero badges):
 
 | Repo Scenario | Blend | Composition |
 | :--- | :---: | :--- |
 | Native desktop app with complex core engine | **01 + 07** | Hardware hero & 2×2 screenshots + Mermaid architecture & invariants |
 | Agent skill targeting global GitHub Trending | **02 + 03** | 4-column workflow strip + instant `npx` command & collapsible FAQ |
 | High-speed Rust/Go CLI with interactive TUI | **04 + 06** | Benchmark bar chart + terminal preview & keybinding cheat-sheet |
-| Senior-dev tool with daily copy-paste tasks | **05 + 10** | Zero-badge candid manifesto & non-goals + runnable task recipes |
+| Private / internal engineering service | **07 + 10** | Top Mermaid diagram + 5-minute onboarding & copy-paste runbooks |
 
 ---
 
@@ -114,11 +134,14 @@ When one pure archetype isn't enough, pair **one primary spine** with **one sign
 
 ```text
 readme-craft/
-├── SKILL.md                         # Core agent skill entrypoint
-├── assets/                          # Icon + dark/light <picture> SVGs
+├── SKILL.md                         # Core agent skill entrypoint (3 modes, 5-step workflow)
+├── scripts/
+│   └── audit-readme.mjs             # Zero-dependency pre-ship README validator CLI
+├── assets/                          # Icon + dark/light <picture> SVGs & Studio screenshots
 ├── references/
 │   ├── archetypes.md                # Block specs, line budgets & hybrid blends
 │   ├── patterns.md                  # Copy-paste GitHub Markdown/HTML patterns
+│   ├── svg-craft.md                 # Calibrated GitHub Dark/Light SVG palette & text math
 │   ├── research-benchmark.md        # Findings from 34 audited high-star repos
 │   └── audit-checklist.md           # Mandatory pre-ship verification gate
 └── examples/
