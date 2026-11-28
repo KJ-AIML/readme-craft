@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="readme-craft emblem">
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="#111318" stroke="#2c333f" stroke-width="2.5"/>
+  <g fill="#34d399" opacity="0.22">
+    <circle cx="34" cy="34" r="2.5"/><circle cx="64" cy="34" r="2.5"/><circle cx="94" cy="34" r="2.5"/>
+    <circle cx="34" cy="94" r="2.5"/><circle cx="64" cy="94" r="2.5"/><circle cx="94" cy="94" r="2.5"/>
+  </g>
+  <rect x="28" y="38" width="72" height="52" rx="10" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <path d="M40 74 V54 L51 66 L62 54 V74" fill="none" stroke="#34d399" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M77 54 V72 M70 65 L77 73 L84 65" fill="none" stroke="#38bdf8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

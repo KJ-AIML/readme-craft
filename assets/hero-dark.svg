@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="readme-craft 4-stage pipeline in dark mode">
+  <rect x="1" y="1" width="838" height="268" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="838" height="38" rx="16" fill="#161b22"/>
+  <rect x="1" y="24" width="838" height="15" fill="#161b22"/>
+  <line x1="1" y1="39" x2="839" y2="39" stroke="#30363d" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5f56"/><circle cx="40" cy="20" r="5" fill="#ffbd2e"/><circle cx="56" cy="20" r="5" fill="#27c93f"/>
+  <text x="78" y="24" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11.5" font-weight="600" fill="#8b949e">readme-craft · 34 audited star repos · 10 wireframe archetypes</text>
+  <rect x="694" y="9" width="128" height="21" rx="10.5" fill="rgba(52,211,153,0.14)" stroke="#10b981"/>
+  <text x="758" y="23" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">AGENT SKILL v1</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="66" width="174" height="148" rx="12" fill="#161b22" stroke="#38bdf8" stroke-width="1.6"/>
+  <rect x="38" y="80" width="54" height="20" rx="5" fill="rgba(56,189,248,0.15)"/>
+  <text x="65" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#38bdf8" text-anchor="middle">STEP 01</text>
+  <text x="38" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Audit Repo</text>
+  <text x="38" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">Cargo / package.json</text>
+  <text x="38" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">CLI flags &amp; assets</text>
+  <text x="38" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#34d399">Zero invented claims</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M202 140 H226 M221 135 L227 140 L221 145" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="232" y="66" width="174" height="148" rx="12" fill="#161b22" stroke="#34d399" stroke-width="1.6"/>
+  <rect x="246" y="80" width="54" height="20" rx="5" fill="rgba(52,211,153,0.15)"/>
+  <text x="273" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">STEP 02</text>
+  <text x="246" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Pick Archetype</text>
+  <text x="246" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">10 proven styles</text>
+  <text x="246" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">Auto-route or blend</text>
+  <text x="246" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#34d399">Audience-matched</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M410 140 H434 M429 135 L435 140 L429 145" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="440" y="66" width="174" height="148" rx="12" fill="#161b22" stroke="#f59e0b" stroke-width="1.6"/>
+  <rect x="454" y="80" width="54" height="20" rx="5" fill="rgba(245,158,11,0.15)"/>
+  <text x="481" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">STEP 03</text>
+  <text x="454" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Compose Blocks</text>
+  <text x="454" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">&lt;picture&gt; Dark/Light</text>
+  <text x="454" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">Grids, Mermaid, FAQ</text>
+  <text x="454" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#fbbf24">0–6 badges max</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M618 140 H642 M637 135 L643 140 L637 145" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 4 -->
+  <rect x="648" y="66" width="168" height="148" rx="12" fill="#161b22" stroke="#a855f7" stroke-width="1.6"/>
+  <rect x="662" y="80" width="54" height="20" rx="5" fill="rgba(168,85,247,0.16)"/>
+  <text x="689" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10.5" font-weight="700" fill="#c084fc" text-anchor="middle">STEP 04</text>
+  <text x="662" y="124" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#f0f6fc">Anti-Slop Gate</text>
+  <text x="662" y="148" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">5-sec fold check</text>
+  <text x="662" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">Verify all paths</text>
+  <text x="662" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#c084fc">Zero hype copy</text>
+
+  <text x="24" y="246" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" fill="#8b949e">Works with Antigravity, Claude Code, Codex &amp; Cursor · Includes offline 10-Style Wireframe Studio</text>
+</svg>
