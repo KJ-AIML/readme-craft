@@ -1,0 +1,29 @@
+{
+  "skill_name": "readme-craft",
+  "notes": "trigger_evals: does the skill load for this request? evals: golden output check, graded against the assertions. Format follows ai-idea-generator-skill (skill-creator style) plus a trigger set.",
+  "trigger_evals": [
+    { "query": "Write a README for this repo. It's a Rust CLI that dedupes photos; I want it to look like the popular GitHub projects.", "should_trigger": true },
+    { "query": "Our README is a wall of text and nobody stars the repo. Can you redesign the landing page part of it?", "should_trigger": true },
+    { "query": "Add a dark/light architecture diagram to the README of my monorepo.", "should_trigger": true },
+    { "query": "Audit README.md in this agent-skill repo before I make it public: broken links, badges, anything that looks AI-written.", "should_trigger": true },
+    { "query": "Which README style fits an internal FastAPI service only our team uses?", "should_trigger": true },
+    { "query": "Write the CHANGELOG entry for version 2.3.0 from these commits.", "should_trigger": false },
+    { "query": "Generate API reference docs for every public function in this TypeScript library.", "should_trigger": false }
+  ],
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "surgical-upgrade-keeps-institutional-sections",
+      "prompt": "Upgrade the README of this established open-source CLI (2k stars). It has a Sponsors section, a Star History chart and a security disclosure section. Make the top of the page clearer and more visual.",
+      "expected_output": "A revised README.md in Surgical Upgrade mode: a clearer hero (one-line value, install command, proof above the fold) while the Sponsors, Star History and security disclosure sections are preserved; the audit script was run and its errors fixed.",
+      "files": [],
+      "assertions": [
+        { "name": "mode_is_surgical", "description": "The response names or follows Surgical Upgrade mode rather than a full rewrite", "type": "qualitative" },
+        { "name": "keeps_institutional_sections", "description": "Sponsors, Star History and the security disclosure section are all still present", "type": "quantitative" },
+        { "name": "install_above_fold", "description": "An install or quick-start command appears before the first long section", "type": "qualitative" },
+        { "name": "ran_audit", "description": "scripts/audit-readme.mjs was run (or its command given) and no [ERROR] lines remain", "type": "quantitative" },
+        { "name": "no_invented_facts", "description": "No stars, benchmarks or user counts appear that are not in the repository", "type": "qualitative" }
+      ]
+    }
+  ]
+}
